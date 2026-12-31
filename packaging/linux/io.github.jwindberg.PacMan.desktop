@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Pac-Man
+Comment=Pac-Man (1980 Namco/Midway Arcade) recreated in Rust
+Exec=pacman
+Icon=pacman
+Categories=Game;ArcadeGame;
+Terminal=false
